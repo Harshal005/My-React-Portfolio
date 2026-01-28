@@ -1,0 +1,131 @@
+.projectsSection{
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+  /* padding: 10rem 7rem; */
+  width: 100%;
+  padding: 8rem 2rem;
+  max-width: 1300px;
+  margin: auto;
+}
+.projectsSection h1{
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 500;
+  /* margin-bottom: 2rem; */
+}
+.projectCard{
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+}
+.projectCard.reverse {
+  flex-direction: row-reverse; /* alternate projects ke liye */
+}
+.projectImage{
+  flex: 1 1 300px;
+}
+.projectImage img{
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.projectDescription{
+  flex: 1 1 300px;
+}
+.projectDescription h3 {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.projectDescription p {
+  margin-bottom: 1.5rem;
+  white-space: pre-wrap;
+  font-size: 1.2rem;
+}
+
+.links a {
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 5px;
+  border: 1px solid #333;
+  transition: all 0.3s;
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+}
+
+.links a:hover {
+  background-color: #333;
+  color: white;
+   transform: translateY(-3px);
+   box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.projectCard:hover img {
+  transform: scale(1.02);
+  transition: 0.4s ease;
+}
+
+
+
+@media (max-width:1024px) {
+  .projectsSection{
+    gap: 6rem;
+  }
+  .projectsSection h1{
+    font-size: 2.6rem;
+  }
+  .projectCard{
+    gap: 3rem;
+  }
+  .projectDescription h3{
+    font-size: 2rem;
+  }
+  .projectDescription p{
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width:768px) {
+  .projectsSection{
+    padding: 6rem 1.5rem;
+    gap: 5rem;
+  }
+  .projectCard,.projectCard.reverse{
+    flex-direction: column;
+  }
+  .projectImage,.projectDescription{
+    width: 100%;
+  }
+  .projectDescription{
+    text-align: center;
+  }
+  .links{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .projectsSection h1{
+    font-size: 2.2rem;
+  }
+  .projectDescription h3 {
+    font-size: 1.7rem;
+  }
+
+  .projectDescription p {
+    font-size: 1rem;
+  }
+  .links{
+    flex-direction: column;
+  }
+  .links a{
+    width: 100%;
+    text-align: center;
+  }
+}

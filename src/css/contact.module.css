@@ -1,0 +1,59 @@
+.contact{
+  padding: 100px 10%;
+  text-align: center;
+}
+
+
+.contact h2{
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: rgba(0, 0, 0, 0.8);
+}
+.contact h1{
+  font-size: 2.8rem;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+.contact p{
+  font-weight: 500;
+  margin-bottom: 50px;
+  color: rgba(0, 0, 0, 0.8);
+ 
+}
+.form{
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.form input,.form textarea{
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+   font-size: 16px;
+}
+.form textarea{
+  min-height: 120px;
+  resize: none;
+}
+.form input:focus,
+.form textarea:focus{
+  outline: none;
+  border-color: #6c63ff;
+}
+.form button{
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.form button:hover{
+  transform: translateY(-2px);
+  background: #443bff;
+}
