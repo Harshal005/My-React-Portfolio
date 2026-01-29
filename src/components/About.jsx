@@ -17,10 +17,10 @@ const About = () => {
         <div className={style.about_image}>
           <img src={aboutImage} alt="" />
 
-          <div className={style.rotate_badge}>
+          {/* <div className={style.rotate_badge}>
             <span>Full Stack Java Developer</span>
             <div className={style.badge_icon}>👨‍💻</div>
-          </div>
+          </div> */}
         </div>
 
         <div className={style.about_details}>
